@@ -30,7 +30,7 @@ the doc folder or subfolders. But it avoids those, that are in an "old" folder.
 
 ## .gitignore text adapted to mulle-sde
 
-The .gitignore is similar but different. Here's an edited copy of the [gitignore PATTERN FORMAT](https://git-scm.com/docs/gitignore) to see the difference:
+.gitignore is very similar but there are differences. Here's an edited copy of the [gitignore PATTERN FORMAT](https://git-scm.com/docs/gitignore) to see the differences:
 
 *  A blank line matches no files, so it can serve as a separator for readability.
 
