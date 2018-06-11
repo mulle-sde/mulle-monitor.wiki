@@ -27,6 +27,7 @@ the doc folder or subfolders. But it avoids those, that are in an "old" folder.
 !old/
 ```
 
+> If you use `[]` for defining a character set, make sure that the hyphen '-' is the last character in the set.
 
 ## .gitignore text adapted to mulle-sde
 
