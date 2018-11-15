@@ -12,7 +12,7 @@
 ## Tasks
 
 * [Task](Task)
-* [Example Task: Synchronize a folder with git](Example-Task:-Synchronize-a-folder-with-git)
+* [Example: Synchronize a folder with git](Synchronize-a-folder-with-git)
 
 
 ## Callbacks
