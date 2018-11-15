@@ -12,6 +12,7 @@
 ## Tasks
 
 * [Task](Task)
+* [Example Task: Synchronize a folder with git]()
 
 
 ## Callbacks
